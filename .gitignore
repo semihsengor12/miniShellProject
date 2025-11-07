@@ -1,0 +1,6 @@
+*.o
+myshell
+*.bak
+*.swp
+.vscode/
+.idea/
